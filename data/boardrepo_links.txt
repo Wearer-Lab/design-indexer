@@ -1247,6 +1247,7 @@ https://github.com/Srushti-D-Hebbar/esp32-c3-wroom02-development-board
 https://github.com/Srushti-D-Hebbar/raspberry-pi-pico-development-board
 https://github.com/Srushti-D-Hebbar/transformerless-power-supply
 https://github.com/Staacks/gbinterceptor
+https://github.com/Stachu1/KVM_Switch
 https://github.com/StanZalewski/lorawan-tenant-assistant
 https://github.com/Stanlazy/ZYNQ_Ruler
 https://github.com/StarGate01/hl-alyx-glove
@@ -9018,6 +9019,7 @@ https://github.com/trublion/boite_a_bourdon_control_board
 https://github.com/trublion/turtable_control_board_hbridge
 https://github.com/trublion/turtable_control_board_servo
 https://github.com/tschiemer/midi-uart-adapter
+https://github.com/tsoding/nob.h
 https://github.com/ttankbuster/Cyberwatch
 https://github.com/tti0/usb-monostable
 https://github.com/ttl/fmcw3
