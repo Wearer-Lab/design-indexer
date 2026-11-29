@@ -3163,6 +3163,10 @@ https://github.com/dannixon/pico-plc
 https://github.com/dannyandreev/BOM-Lights
 https://github.com/dannyandreev/thelittlerascal-electrical
 https://github.com/dannyscreations/smart-watch
+https://github.com/dannywarmann/Breadboard-Power-Supply
+https://github.com/dannywarmann/ESP32-sensor-board
+https://github.com/dannywarmann/MCU-Datalogger
+https://github.com/dannywarmann/Tiny-Solar-Power-Supply-PCB-Redesign
 https://github.com/danpage/nandboard
 https://github.com/dantidote/sphinxmoth
 https://github.com/danysan2000/bitaxe_antminer
