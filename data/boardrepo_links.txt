@@ -649,6 +649,7 @@ https://github.com/Jana-Marie/USB-I2C-BRIDGE
 https://github.com/Jana-Marie/ligra
 https://github.com/Jana-Marie/type-c-recessed
 https://github.com/JaninaWibker/jdkbd
+https://github.com/JannikB5825/VacuumPump
 https://github.com/Jannled/SmartScale
 https://github.com/Jarins/Solder-Paste-Dispenser-with-DCMotor
 https://github.com/JasMoH/Photoacoustic
