@@ -499,6 +499,7 @@ https://github.com/ElectronicCats/tutorials
 https://github.com/ElektroNeo/KiCAD-Designs
 https://github.com/Embebidos-Fran-Marcos-Nacho/tdse-tf_1-2
 https://github.com/Emmanuel-Roy/Emu-Board
+https://github.com/EncryptSine/40-MOS
 https://github.com/Ender878/Shard
 https://github.com/EngMeesh/ESP32_IoT_Dev_Board
 https://github.com/Engineer162/Home-Automation-Interface
