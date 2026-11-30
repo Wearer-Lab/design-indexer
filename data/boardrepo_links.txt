@@ -512,6 +512,16 @@ https://github.com/ExTc-aShiSh/Power-Supply-12v-DC-
 https://github.com/ExTc-aShiSh/buck-converter-kicad-design
 https://github.com/Exellent1988/USBFanHub
 https://github.com/ExposureLabs/M13-SDL
+https://github.com/FBIopeningUPP/ArcLoom
+https://github.com/FBIopeningUPP/ChromaDeck
+https://github.com/FBIopeningUPP/H7-Beast
+https://github.com/FBIopeningUPP/LeanLine
+https://github.com/FBIopeningUPP/aerix
+https://github.com/FBIopeningUPP/aerix-20x20
+https://github.com/FBIopeningUPP/aerix-core
+https://github.com/FBIopeningUPP/corne-ulp
+https://github.com/FBIopeningUPP/nexora-sbc
+https://github.com/FBIopeningUPP/snowflake-compact
 https://github.com/FDSoftware/KiCAD_devops
 https://github.com/FDSoftware/rusefi_wideband
 https://github.com/FForzano/xgsail-e1
@@ -730,6 +740,7 @@ https://github.com/Ktheara/big-7segment-display-arduino
 https://github.com/Kushal-Sachdeva78/RFID
 https://github.com/Kushal-Sachdeva78/VVS-Ballers-RoboCup
 https://github.com/Kylian4545/CoolTechGames
+https://github.com/LCT2008/micro-gameboy
 https://github.com/LIBVproject/LIBV-ventilator-pcb
 https://github.com/LMJesusGG/Rin-Tin-Tin-RTT-
 https://github.com/LNH-team/Lost-NDS-TV
@@ -5515,6 +5526,8 @@ https://github.com/ktemkin/foxglove
 https://github.com/ktkd/rpi_spi_board
 https://github.com/kubajznicek/AdaptBoard-keypad
 https://github.com/kubek344/keyboard-pcb-test
+https://github.com/kubiq/autostop-killer
+https://github.com/kubiq/n-gauge
 https://github.com/kuenrg153/bitshokanini_v1.1
 https://github.com/kuku-199/newsky
 https://github.com/kumamuk-git/roBa
