@@ -383,6 +383,7 @@ https://github.com/DevonHope/HMD-Fusion-DIY-Cases
 https://github.com/Diapolo10/lidar-projekti
 https://github.com/Didgy74/didgy-kb
 https://github.com/Diego-Luna/Brain
+https://github.com/DinE-1/vgaBreakoutBoard
 https://github.com/DmaEvilCorp/MoodeAudioBuild
 https://github.com/DoImant/KiCad-ALPS-Potisteuerung
 https://github.com/DoImant/KiCad-ATMega-Board
@@ -5651,6 +5652,7 @@ https://github.com/letoine/neogeocontrollertousb
 https://github.com/letrend/yac-nc1
 https://github.com/lewiscollum/frostav
 https://github.com/lexbalker/picomemcard
+https://github.com/lexcibien/H-Shifter_DIY_Hardware
 https://github.com/lfantoniosi/tn_vdp
 https://github.com/lfantoniosi/wondertang
 https://github.com/lfiack/2627_ESE_TD_KICAD
@@ -6836,6 +6838,7 @@ https://github.com/okemessi/midimalletg
 https://github.com/okkdev/comfybox
 https://github.com/oldrev/borneo-doser
 https://github.com/oleg-milantiev/ros2-vedrus
+https://github.com/oleksandrmaslov/wafer-keyboard
 https://github.com/olell/coinmatrix
 https://github.com/olfactorybehaviorlab/valve_tester
 https://github.com/oli4wolf/split-flap-display
@@ -7725,6 +7728,7 @@ https://github.com/roens/RPi-PWM-Fan-interface
 https://github.com/rogger/schneggi-sensor
 https://github.com/roguepengu1n/zturn_breakout
 https://github.com/rohamid/chroma-pixel-h743
+https://github.com/rohithk-1/Astron-Endurance-PCB
 https://github.com/rojar2006/plant-monitoring-system
 https://github.com/rojosinalma/soundspy
 https://github.com/rolaca11/christmas-tree-pcb
