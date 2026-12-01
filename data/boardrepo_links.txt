@@ -640,6 +640,7 @@ https://github.com/ItsNotDaan/LiberBoard
 https://github.com/IvBarriosUN/RPM-Hall-UN
 https://github.com/IvDm/Z-probe-on-smd-resistors-2512
 https://github.com/IvarNilsson/Castle_Automation
+https://github.com/J428-cyber/macropad-67
 https://github.com/JAS-UCF/KICAD-Workshop
 https://github.com/JAS-UCF/PULP
 https://github.com/JAndersM/Z80_Labcomputer
@@ -1455,6 +1456,7 @@ https://github.com/abelyudhoo/Automatic-Laundry-Weighing-System
 https://github.com/abend0c1/sieg-sc4-dsky
 https://github.com/abgelehnt/tiny-daplink
 https://github.com/abhishek-xi/KiCad-DRV8833-Motor-Driver
+https://github.com/ablobeus/heart-pulse-sensor
 https://github.com/abzman/intellivision-t-card
 https://github.com/abzman/modular-i2c-board-set
 https://github.com/abzman/ramsey-ct-70
@@ -4716,6 +4718,7 @@ https://github.com/i-solder/minicon
 https://github.com/i2cjak/framework_expansion_cards
 https://github.com/i386koba/CelluCon.kicad
 https://github.com/iam4722202468/thinkpadbattery
+https://github.com/iamdarshg/dev-board
 https://github.com/iamdejan/breadboard-regulator
 https://github.com/iamkaifpathaan/KiCad-PCB-Assessment
 https://github.com/iammadhav2005/KiCAD_PCB_Design_Projects
@@ -7324,6 +7327,7 @@ https://github.com/practable/governor-nidec
 https://github.com/practable/spinner-amax
 https://github.com/practable/spinner-nidec
 https://github.com/prajeetkumar2006/mcu-datalogger-with-eeprom-and-clock
+https://github.com/praneelpa/gyre
 https://github.com/prapooskur/big-switch-pcb
 https://github.com/preferlinux/open-source-multimeter
 https://github.com/prestofuoco/rpi-hwab
