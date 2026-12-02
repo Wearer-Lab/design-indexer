@@ -763,6 +763,7 @@ https://github.com/Lotlab/Lot60-BLE-Keyboard
 https://github.com/Loubear111/iMac-G3-VGA
 https://github.com/LouisB-CA/jumpack-01
 https://github.com/LucaBenzi/orologio-eink
+https://github.com/LuisFreitas18/Embedded_Complementary_Projects
 https://github.com/LukeVassallo/RL_PCB
 https://github.com/LuminiCode/PCB-KiCAD
 https://github.com/Luos-io/Examples
@@ -1086,6 +1087,8 @@ https://github.com/Rodgers-RLE-Laboratory/westbond_353637f_automation
 https://github.com/Rohit04121998/Inverting-Op-Amp
 https://github.com/RoiCorporation/door-alarm
 https://github.com/Rolel/DSBClone
+https://github.com/Ruanfc/cwc_circulating_water_channel
+https://github.com/Ruanfc/cwc_esp32_kicad
 https://github.com/Rubey4112/hackcard
 https://github.com/Rufilla/ESP32_HAT
 https://github.com/Rufilla/LuckFox-Core3506-Carrier
@@ -3374,6 +3377,7 @@ https://github.com/dimka-rs/mykicad
 https://github.com/dineshannayya/riscduino_bringup
 https://github.com/dingyifei/afterburner-ffc
 https://github.com/dingyifei/nhw68
+https://github.com/dipanshudhage/Embedded-Hardware-Designs
 https://github.com/directive0/tr-108
 https://github.com/directive0/tr-109
 https://github.com/dirkbeer/Helium_Bridge_WS80
@@ -6597,6 +6601,7 @@ https://github.com/nategri/chernobyl_dice
 https://github.com/nathaniel-fargo/presentinator
 https://github.com/naufalboys/mic-preamp
 https://github.com/navan93/ulighthouse
+https://github.com/naveenkumar-sudoai/Chill_vandu-BadUSB-
 https://github.com/ncku-formula-racing/circuit
 https://github.com/ncmst/electrospinning-device
 https://github.com/ncolomer/WaterTankMonitor
