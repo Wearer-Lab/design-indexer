@@ -179,6 +179,7 @@ https://github.com/AzatKaya1/KiCad-ESP32-S3-Custom-DevBoard
 https://github.com/B1QUAD/spaceInvaderPCBBadge
 https://github.com/BASM/cp2102
 https://github.com/BEKOS-Keyboards/Muse
+https://github.com/BRaj36001k/BoostConvertors
 https://github.com/BYU-ELC/PcbDesign
 https://github.com/BadenLab/3Dprinting_and_electronics
 https://github.com/BadenLab/Open-Visual-Stimulator
@@ -558,6 +559,7 @@ https://github.com/FumBlau/noMoreAAbatts
 https://github.com/Fyfar/capacitor_leakage_tester
 https://github.com/Fyfar/mk_52_keyboard
 https://github.com/GEIGEIGEIST/KLOR
+https://github.com/GGX404/Capstone-PCB
 https://github.com/Gabse/PicKitUP
 https://github.com/Gallardo7761/nrf24l01_rpi_adapter
 https://github.com/GaudiLabs/OpenThereminV4_EurorackBreakout
@@ -1778,6 +1780,7 @@ https://github.com/akornsys-rdi/silent-audio-motion
 https://github.com/akreager/Instrument-Cluster-Tester
 https://github.com/akreager/cd_changer_emulator
 https://github.com/aks4896/epaper_badge
+https://github.com/akshitettedev/MyPCBs
 https://github.com/akuker/bluescsi-v2
 https://github.com/al-255/flora2
 https://github.com/al-nafuur/keyportari
@@ -9428,6 +9431,7 @@ https://github.com/winsrrow/conmutador-antenas-1x6
 https://github.com/wir-mo/sowesta
 https://github.com/wirenux/USBC-UART
 https://github.com/wiretap-retro/mt32-pi-bay
+https://github.com/wishbone305/ESP32-C3_DEV_KIT
 https://github.com/wittend/hf103-min
 https://github.com/wittend/psws-xerxes-dual
 https://github.com/wittend/uncutgem
