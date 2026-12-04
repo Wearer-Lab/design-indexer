@@ -3790,6 +3790,7 @@ https://github.com/erbws/dhu-stc51
 https://github.com/erc-bpgc/snakebot
 https://github.com/ercanersoy/Arduino-Compatible-Board
 https://github.com/ereisch/data_east_ps
+https://github.com/erenmeren/maratus-hardware
 https://github.com/ergokb/phoenix
 https://github.com/ergonautkb/one
 https://github.com/eric5512/Automatic-sampler
@@ -9568,6 +9569,7 @@ https://github.com/yope/kamaq
 https://github.com/yoppeh/eeprom-programmer
 https://github.com/yorkaerospace/phoenix-hw
 https://github.com/youngd24/bcoin2024
+https://github.com/yourbuddyconner/cahoots
 https://github.com/yskim96/ucm4
 https://github.com/yskoht/thumbhelix-device
 https://github.com/ysoldak/fpvc-gadget
