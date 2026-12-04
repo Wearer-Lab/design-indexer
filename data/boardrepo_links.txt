@@ -113,6 +113,15 @@ https://github.com/Adrian-dre/KiCad_Traffic_Light_Controller_guide
 https://github.com/AethelVeritas/Klados
 https://github.com/AethelVeritas/Quaero
 https://github.com/Aghosh993/EE_HWDEV_KiCAD
+https://github.com/Ahey0/MicroLab_1
+https://github.com/Ahey0/Micro_Lab5
+https://github.com/Ahey0/Micro_Lab6
+https://github.com/Ahey0/Micro_Lab7
+https://github.com/Ahey0/Micro_Lab8
+https://github.com/Ahey0/Micro_Lab_Project
+https://github.com/Ahey0/micro_Lab2
+https://github.com/Ahey0/micro_Lab3
+https://github.com/Ahey0/micro_lab4
 https://github.com/Ahmed0Sherif/STM32_JNBG
 https://github.com/Ajakovski/Chess-Master-Board
 https://github.com/AkashVarma007/pcb-playground
@@ -861,6 +870,9 @@ https://github.com/NCSU-High-Powered-Rocketry-Club/Launch-Relay-KiCAD
 https://github.com/NCSU-High-Powered-Rocketry-Club/airbrakes-pi-hat
 https://github.com/NNNILabs/Manhattan-Adapters-Prototyping-Ideas
 https://github.com/Na55im/keithley199-upgrade
+https://github.com/Nadoooor/Current-Hacker
+https://github.com/Nadoooor/SnakeBoard
+https://github.com/Nadoooor/SnakePad
 https://github.com/Narkoleptika/josukey
 https://github.com/Natasha-Eman/32-bit-Universal-Shift-Register
 https://github.com/Neuroszima/KiCAD_portfolio
