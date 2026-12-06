@@ -4388,6 +4388,7 @@ https://github.com/greatscottgadgets/amalthea
 https://github.com/greatscottgadgets/amalthea-hardware
 https://github.com/greatscottgadgets/cydonia
 https://github.com/greatscottgadgets/cynthion-hardware
+https://github.com/greatscottgadgets/demo-kit
 https://github.com/greatscottgadgets/hackrf
 https://github.com/greatscottgadgets/hackrf-pro
 https://github.com/greatscottgadgets/lab-notes
