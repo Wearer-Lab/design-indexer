@@ -422,6 +422,7 @@ https://github.com/EPSILON0-dev/RP2040-Breakout-Board
 https://github.com/ET3054/KiCad_CrashCourse
 https://github.com/ETAChalmers/KiCad-JLC-template
 https://github.com/ETM-Code/ReplicateLayout-kicad10
+https://github.com/EasyGamer699/uav-acoustic-localization
 https://github.com/Edewin/testKicad
 https://github.com/Edgeberry/Edgeberry-Baseboard
 https://github.com/Ekips-Prime-Pro/Charger
@@ -511,6 +512,7 @@ https://github.com/ElektroNeo/KiCAD-Designs
 https://github.com/Embebidos-Fran-Marcos-Nacho/tdse-tf_1-2
 https://github.com/Emmanuel-Roy/Emu-Board
 https://github.com/EncryptSine/40-MOS
+https://github.com/EncryptSine/tetris-earring
 https://github.com/Ender878/Shard
 https://github.com/EngMeesh/ESP32_IoT_Dev_Board
 https://github.com/Engineer162/Home-Automation-Interface
