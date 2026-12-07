@@ -7895,6 +7895,7 @@ https://github.com/sabogalc/project-pico
 https://github.com/sachinkum0009/kicad-projects
 https://github.com/sadaoikebe/snakeoilxy-ffc
 https://github.com/sadekbaroudi/vik
+https://github.com/sadman-showmik/Electromagnetic-Coupling-PCB
 https://github.com/sadteeto/buhsat-v0
 https://github.com/safecast/bgeigiecast
 https://github.com/sagarHackeD/Arduino_pro_mini_KiCad5
