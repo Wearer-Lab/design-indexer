@@ -4875,6 +4875,7 @@ https://github.com/iowascaledengineering/ckt-fred
 https://github.com/iowlabs/camara_electroforesis
 https://github.com/iowlabs/taller_KiCad
 https://github.com/ipxe/keyflogger
+https://github.com/irfan-w/Electret-Rafflesia
 https://github.com/iron-panthers/corgibot
 https://github.com/ironiron/servo-tester
 https://github.com/ironsteel/apple-ice
