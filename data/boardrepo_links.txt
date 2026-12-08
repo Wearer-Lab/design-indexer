@@ -705,6 +705,7 @@ https://github.com/JordanAceto/rust_ribbon_controller
 https://github.com/JorgeS15/wpc
 https://github.com/Joseph-Ladino/Zero-Presence
 https://github.com/Jpwaters09/Macro-Pad
+https://github.com/JuKimpfler/TeslaPower
 https://github.com/K0nradG/self-balancing-robot
 https://github.com/K4LCIFER/thermometer-digital-min_max
 https://github.com/KCORES/KCORES-FlexibleLOM-Adapter
@@ -2271,6 +2272,8 @@ https://github.com/awonak/synthcard
 https://github.com/awygle/smolfpga
 https://github.com/axiometa/brodboost-c
 https://github.com/axpaul/Avionic-Mastodonte
+https://github.com/axpaul/KiLaunch
+https://github.com/axpaul/KinetiCoreDC-Light
 https://github.com/axvelo/PCB-Kicad-F446
 https://github.com/ayan4m1/kicad-bambu-xa007
 https://github.com/ayrxz47/cansat1
