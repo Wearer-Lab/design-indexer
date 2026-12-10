@@ -2536,6 +2536,11 @@ https://github.com/bluesatunsw/rocketry-datasat
 https://github.com/blueskull/picogate
 https://github.com/bluesmart-robotics/Bsr-drive
 https://github.com/bluesmart-robotics/batterie
+https://github.com/bluesmart-robotics/khepri-bsr-drive
+https://github.com/bluesmart-robotics/khepri-carte-controle
+https://github.com/bluesmart-robotics/khepri-carte-facade
+https://github.com/bluesmart-robotics/khepri-carte-pmp
+https://github.com/bluesmart-robotics/khepri-ecran-rond-1.75
 https://github.com/blueteamvillage/btv_dc32_badge
 https://github.com/bluetiger9/breeze-smartsensorhub
 https://github.com/bluetiger9/coolswitch
