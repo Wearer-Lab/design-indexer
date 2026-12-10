@@ -4353,6 +4353,7 @@ https://github.com/gngeovane/cnc-plotter
 https://github.com/goakley/tokiponakeyboard
 https://github.com/goat-hill/bitclock
 https://github.com/gobabygocarswithjoysticks/gbg-pcb
+https://github.com/godito/octostep
 https://github.com/gold-rush-robotics/pcb_2024
 https://github.com/golioth/elixir-hw
 https://github.com/golioth/ostentus-hw
