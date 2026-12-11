@@ -1968,6 +1968,7 @@ https://github.com/angelisidro/badgeLEDsDoElectronics
 https://github.com/angeljmc/agriot-sensor-node
 https://github.com/angelnu/esphome
 https://github.com/angelnu/lorawansensor
+https://github.com/anghLzz/vcu-pilot
 https://github.com/angusgbishop/pnpcam
 https://github.com/animb/clock-radio
 https://github.com/anish1732/Mini-Inverter-PCB-Design-KiCAD-
