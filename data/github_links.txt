@@ -1,0 +1,4 @@
+https://github.com/dustin/snippets/blob/0bb0cfd54a702054624e1fd2d82007b02b23084b/eagle/4pwm.brd
+https://github.com/dustin/snippets/blob/0bb0cfd54a702054624e1fd2d82007b02b23084b/eagle/littlelights.brd
+https://github.com/dustin/snippets/blob/0bb0cfd54a702054624e1fd2d82007b02b23084b/eagle/littlerlights.brd
+https://github.com/dustin/snippets/blob/0bb0cfd54a702054624e1fd2d82007b02b23084b/eagle/transponder.brd
