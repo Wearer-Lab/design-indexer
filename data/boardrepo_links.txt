@@ -165,6 +165,17 @@ https://github.com/ArsalanDotMe/rpi-led
 https://github.com/ArturVRSampaio/hatsu_ino
 https://github.com/Arvind595/KiCAD-Drafts
 https://github.com/Aryaman22102002/PCB_Design_LSA
+https://github.com/Aryan-git-byte/AgriRover
+https://github.com/Aryan-git-byte/Arduino-nano-compatible-shield
+https://github.com/Aryan-git-byte/BiliTrack
+https://github.com/Aryan-git-byte/CIPHER
+https://github.com/Aryan-git-byte/CodeMate
+https://github.com/Aryan-git-byte/FDC2214-Module
+https://github.com/Aryan-git-byte/Soil-metrics
+https://github.com/Aryan-git-byte/SoilMetrics-Lite
+https://github.com/Aryan-git-byte/codemate-v2
+https://github.com/Aryan-git-byte/mudkip-themed-chaser
+https://github.com/Aryan-git-byte/uno-x
 https://github.com/AsadImranRafique/CM5-Carrier-Board
 https://github.com/AsadImranRafique/CM5-Carrier-Board-Rev2
 https://github.com/Asrafiel/Dirty-Nachos
@@ -3647,6 +3658,7 @@ https://github.com/eevengers/thunderscope
 https://github.com/eewiki/bbb-dlp-flir-project
 https://github.com/eez-open/psu-hw
 https://github.com/eflecto/my-first-electronics-project
+https://github.com/efletchlives/apple
 https://github.com/eflukx/spindlecontroller
 https://github.com/eggfly/espiff
 https://github.com/eggsworks/solanum
