@@ -1313,6 +1313,7 @@ https://github.com/SuperFola/floppy
 https://github.com/Supermanuu/BatterySwitcher
 https://github.com/Supertiger576/hcb-wifi-rp2040-devboard
 https://github.com/SuzieLinux/kicad_projects
+https://github.com/Svvyppy/Peleng_PCB
 https://github.com/SwaroopPK/Sallen-Key-Low-Pass-Filter
 https://github.com/Swonkie/DeskFighter
 https://github.com/Syralist/tcs-monitor
