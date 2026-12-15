@@ -7952,6 +7952,8 @@ https://github.com/sampreets3/maria-robot
 https://github.com/samscam/clocklet
 https://github.com/samvandenabeele/cansat
 https://github.com/sanctuary-systems-com/rpi-cm5io-mini-itx
+https://github.com/sandgum/Triangulate-MS_01-Matrix-LED-Studs
+https://github.com/sandgum/Triangulate-Zboard_01
 https://github.com/sandorex/diy-digital-clock
 https://github.com/sangibeaud/kibot_variants_ci_testing
 https://github.com/sanjit1/attiny2x4x8x-programmers
