@@ -1092,6 +1092,7 @@ https://github.com/RetroLoom/HKTV13RGB
 https://github.com/RetroNynjah/IEC-Switch
 https://github.com/RetroStack/TRS-80-Model-I-Power-Supply
 https://github.com/RichardM-1337/PCB-Keychain
+https://github.com/Ritwik-main/ESP32_PCB
 https://github.com/RoMadrigal/TalkbackPedal-PCB
 https://github.com/RoMadrigal/WalkieTalkie-ChargerPCB-IE0313
 https://github.com/Rob-Orb/Cards
