@@ -1,6 +1,7 @@
 https://github.com/0101shift/project_oak
 https://github.com/0nonymous/Breadboard-CPU-Computer-System
 https://github.com/0rax/esphome-xiao-base
+https://github.com/0x000f1/anyPLC
 https://github.com/0x23/micromanipulatorstepper
 https://github.com/0xCB-dev/0xCB-FlasherDasher
 https://github.com/0xPolybit/pcb-kicad
@@ -8158,6 +8159,7 @@ https://github.com/shishir-dey/pcb-dev-fpga-ice40
 https://github.com/shishir-dey/pcb-mcu-stm32c0
 https://github.com/shishir-dey/pcb-rf-4g-ublox
 https://github.com/shizacat/tuss4470-dev-board
+https://github.com/shjj30074-dotcom/ard
 https://github.com/shlok-ac/Servo-Controller-555
 https://github.com/shm-dmitry/air-detector
 https://github.com/shm-dmitry/auto_close_window
