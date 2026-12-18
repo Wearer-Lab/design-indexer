@@ -896,6 +896,7 @@ https://github.com/New-England-Weather-Balloon-Society/Tiny4FSK
 https://github.com/NiccoloTonetto/Cubli-Space-challenge-2026
 https://github.com/Nicell/epaper-102
 https://github.com/Nicell/nrf52840-dongle-e73
+https://github.com/Nicholas1023/macro-microcontroller-2
 https://github.com/NickStassen/nicklink
 https://github.com/Nieflav/kicad_project
 https://github.com/NightLaneOrg/nr-si468x-module
