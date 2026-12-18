@@ -1407,6 +1407,7 @@ https://github.com/UzixLS/zxuno1010-board
 https://github.com/VTNSI-SDA/kicad_pga103
 https://github.com/Vang-er/Aoma-welcome
 https://github.com/Vang-er/SuperPad
+https://github.com/Vang-er/nfc-card
 https://github.com/VasilKalchev/8bit-quad.hw
 https://github.com/Ventratrat/KiCad-proj
 https://github.com/Vickyvikranth0712/nRF52-Water-Quality-Monitoring-Platform
