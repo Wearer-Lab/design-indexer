@@ -175,6 +175,7 @@ https://github.com/Aryan-git-byte/CodeMate
 https://github.com/Aryan-git-byte/FDC2214-Module
 https://github.com/Aryan-git-byte/Soil-metrics
 https://github.com/Aryan-git-byte/SoilMetrics-Lite
+https://github.com/Aryan-git-byte/Temperature-Probe
 https://github.com/Aryan-git-byte/codemate-v2
 https://github.com/Aryan-git-byte/mudkip-themed-chaser
 https://github.com/Aryan-git-byte/uno-x
