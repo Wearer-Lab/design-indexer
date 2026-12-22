@@ -533,6 +533,7 @@ https://github.com/Engineer162/Home-Automation-Interface
 https://github.com/Engr-umer-mohammed/Lynx-30-Camera-Trap
 https://github.com/Envious-Data/Env-KB
 https://github.com/Envious-Data/Env-NPD
+https://github.com/EpicStrike5/GBIO0029-ECG-FrontEnd
 https://github.com/ErebosGR/death-cap-fuzz-pedal-kicad
 https://github.com/ExTc-aShiSh/PAM-Using-555-Timer
 https://github.com/ExTc-aShiSh/Power-Supply-12v-DC-
