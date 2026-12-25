@@ -637,6 +637,7 @@ https://github.com/Hecatron-Cad/Hecatron.Kicad.General
 https://github.com/Hecatron-Cad/Hecatron.Kicad.Libs
 https://github.com/HeiLaut/ble-physics-sensors
 https://github.com/Heorenmaru/Hardware
+https://github.com/Het-Bhavsar/loop0
 https://github.com/HexRx/STM8S001J3_tiny_board
 https://github.com/HeyJoFlyer/led-star-pcb
 https://github.com/HeyJoFlyer/pcb-christmas-card
