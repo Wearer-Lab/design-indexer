@@ -1016,6 +1016,7 @@ https://github.com/OzanE1/CCM7
 https://github.com/OzanE1/CCM7A
 https://github.com/PA3AEF/HP8562A-Tracking-Generator
 https://github.com/PHinterbauer/JDG-71B
+https://github.com/PKCubed/LibreCom
 https://github.com/PROJECT-BIRO/Biro-1
 https://github.com/Pakequis/Chaos_papagali
 https://github.com/Pakequis/Clock_PiW
@@ -8151,6 +8152,8 @@ https://github.com/shengwen-tw/nixie-clock
 https://github.com/sherrardtr4129/realsense-bno055-pose-estimation
 https://github.com/shiekhgray/graynoise
 https://github.com/shiftregister/shiftregister
+https://github.com/shilapi/FlipperZero-ST-Link_v3_devboard
+https://github.com/shilapi/ch341-to-mfi-chip
 https://github.com/shimo8810/rust-board
 https://github.com/shimo8810/spectrum-analyzer
 https://github.com/shimotoriharuki/2018_RobotLancer_kicad
