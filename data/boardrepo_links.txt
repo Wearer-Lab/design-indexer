@@ -2466,6 +2466,7 @@ https://github.com/beulard/lard84
 https://github.com/bezmi/brother_embroidery_card_experiments
 https://github.com/bfaliszek/smogly-pcb
 https://github.com/bfarago/xmos_cpld_slice
+https://github.com/bfox8623/Flight-Controller
 https://github.com/bfrigon/alarm-clock-hardware
 https://github.com/bfrigon/alarm-clock-v3
 https://github.com/bgb-0/media-controller
@@ -3269,6 +3270,7 @@ https://github.com/davidclifford/cscvon8
 https://github.com/davidknoll/rmnimbus
 https://github.com/davidmolony/f405_pill
 https://github.com/davidmurrayp2p/photonpowerzero
+https://github.com/davidphamthecat/PCBs
 https://github.com/davidphilipbarr/Sweep
 https://github.com/davidphilipbarr/saturnine
 https://github.com/davidrothb/Huawei-R4850G2-esk8-charger
