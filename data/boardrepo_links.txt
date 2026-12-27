@@ -7138,6 +7138,7 @@ https://github.com/paulsonkantony/KiCAD-Boards
 https://github.com/pavelmc/multi-probe-swr-meter
 https://github.com/pavlovvalkan/ad7124-4bruz-rl-based-pcb
 https://github.com/pbozeman/kicad-base-legacy
+https://github.com/pbrooksj/Aruba2920FanSpoof
 https://github.com/pcamus/educational-boards
 https://github.com/pcaunegre/mkrfoxwindshield
 https://github.com/pcbcupid/hackathon-keychain
