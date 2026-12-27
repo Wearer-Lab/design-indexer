@@ -1105,6 +1105,7 @@ https://github.com/RoMadrigal/WalkieTalkie-ChargerPCB-IE0313
 https://github.com/Rob-Orb/Cards
 https://github.com/RobThree/OpenSpool-AMS
 https://github.com/RobThree/TemperatureDisplay
+https://github.com/RobbyV2/meenie_controller
 https://github.com/Robert-Riordan-UCD/8_Bit_CPU_PCB
 https://github.com/RobertGawron/CosmicRayDetector
 https://github.com/RobertGawron/GammaSpectrometer
@@ -3241,6 +3242,7 @@ https://github.com/danpage/nandboard
 https://github.com/dantidote/sphinxmoth
 https://github.com/danysan2000/bitaxe_antminer
 https://github.com/danyyanev/laufdaten.info-indoor-display
+https://github.com/daprice/keyswitches.pretty
 https://github.com/darbyshire64/endevourdmx
 https://github.com/dariogg3/powersuppliestester
 https://github.com/darkomenz/index
@@ -4719,6 +4721,7 @@ https://github.com/hotwolf/AriCalculator
 https://github.com/house4hack/pcbfactory
 https://github.com/howie-j/opensolder
 https://github.com/hpbock/esp12-environment-sensor
+https://github.com/hpware/hackpad
 https://github.com/hra1129/KiCad_parts_for_MSX
 https://github.com/hrandib/jbc_station
 https://github.com/hrfmartins/temper
