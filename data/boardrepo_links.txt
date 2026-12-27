@@ -3973,6 +3973,7 @@ https://github.com/farev/atopile-workshop
 https://github.com/farfalleflickan/nack
 https://github.com/farlepet/keithley-615-printer-boards
 https://github.com/farlepet/tek-tla-probes
+https://github.com/fastjack/OmegaFloppy
 https://github.com/fastshift/dutycycle
 https://github.com/fatenozomi/arisu-pcb
 https://github.com/faust-lighting/horticulture_light_eq_3-band
