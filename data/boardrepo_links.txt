@@ -856,6 +856,7 @@ https://github.com/MilosSubotic/LPRS2_2023
 https://github.com/MilosSubotic/LPRS2_2024
 https://github.com/MilosSubotic/OSuRV_2023
 https://github.com/Mimo-Mir/Single-Sided-5V-Power-Supply
+https://github.com/Miqeo/sfp_pmod_alibaba
 https://github.com/MiraiBits/wolf-pack-agri-sensor-kicad
 https://github.com/Mitchkal/kicad
 https://github.com/Modos-Labs/Glider
