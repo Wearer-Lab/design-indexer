@@ -5594,6 +5594,7 @@ https://github.com/krzysztofw/microdevt
 https://github.com/ksmonkey123/moba3
 https://github.com/ktemkin/foxglove
 https://github.com/ktkd/rpi_spi_board
+https://github.com/ktlko/sabik350-diy
 https://github.com/kubajznicek/AdaptBoard-keypad
 https://github.com/kubek344/keyboard-pcb-test
 https://github.com/kubiq/autostop-killer
@@ -8188,6 +8189,7 @@ https://github.com/shorlee/telestern
 https://github.com/shreegw/pcb-design
 https://github.com/shreekumar3d/jigita
 https://github.com/shreya-0718/duckie
+https://github.com/shreyacheedella/x-band-beamformer
 https://github.com/shridattdudhat/oxikit-brainboard
 https://github.com/shruti-dorge18/ac_to_dc_converter-pcb-design
 https://github.com/shubh24321/Bhumi-Drishti
