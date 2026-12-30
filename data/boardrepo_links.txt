@@ -357,6 +357,7 @@ https://github.com/ClubRobotInsat/cartes
 https://github.com/CmdrZin/Educational-Projects
 https://github.com/Code-Tomato/Keyboard2x2
 https://github.com/Coilchain/Coilchain-Hardware
+https://github.com/ConstantlyDying/Badge
 https://github.com/Constellation-destroyer/PCB-design-in-KiCad9.0
 https://github.com/CooperW824/KiCAD-Projects
 https://github.com/CoretechR/SPINC
